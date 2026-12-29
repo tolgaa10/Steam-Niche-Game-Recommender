@@ -1,0 +1,20 @@
+{
+  "50 different players (25 + 15 + 10)": true,
+  "no user id in the file (keys and integer fields other than game fields)": true,
+  "every list has 20 games": true,
+  "every listed game has a name": true,
+  "every listed game has a history review or is new": true,
+  "every example has a liked niche or new game in the full system's top-10": true,
+  "CBF games sit at the slot positions of the rule": true,
+  "mainstream: full system list = EASE list, no shift": true,
+  "ease: lists that follow from the explained scores equal the saved lists": true,
+  "tag_cbf: lists that follow from the explained scores equal the saved lists": true,
+  "full_system: lists that follow from the explained scores equal the saved lists": true,
+  "EASE parts add up to the model score (max abs diff below 1e-5)": true,
+  "Tag-CBF parts add up to the model score (max abs diff below 1e-5)": true,
+  "tag names equal the catalog tags of the game": true,
+  "every listed game has an explanation": true,
+  "info: max abs diff EASE / Tag-CBF": "2.5e-07 / 1.6e-07",
+  "info: listed games without a release year": 0,
+  "info: EASE explanations with share_of_score above 1": 207
+}

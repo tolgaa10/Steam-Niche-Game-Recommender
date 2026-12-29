@@ -1,0 +1,22 @@
+{
+  "SHybP_r0.2_l0.5 scored again: per-player metrics and lists equal the saved test result": true,
+  "SHybP_r0.2 scored again: per-player metrics and lists equal the saved test result": true,
+  "EASE scored again: per-player metrics and lists equal the saved test result": true,
+  "A4: slot rule with rho = 0.2 for every player": true,
+  "A4: every mainstream player has 2 / 4 CBF slots in the top-10 / top-20": true,
+  "A4: share of mainstream players whose C_E order differs from EASE (push active)": 0.9779217474702002,
+  "A4: mainstream C_E games less popular on average than EASE's": true,
+  "A5: games outside the EASE set sit exactly at the full system's slots": true,
+  "A5: the C_E games equal those of the full system": true,
+  "A5: mainstream lists equal EASE": true,
+  "A5: slot games differ between seeds (share of explorer lists with a slot, s0 vs s1)": 1.0,
+  "A6: slot positions and slot games equal those of the full system": true,
+  "A6: mainstream lists = saved ItemKNN order restricted to C_E": true,
+  "all lists full (20 games)": true,
+  "no game reviewed in the history in any list": true,
+  "no repeated game in any list": true,
+  "metrics in [0, 1]": true,
+  "A0-A3: seed values equal the test run's agg_seeds.csv (max abs diff)": 9.952975943416931e-17,
+  "A0-A3: max abs diff below 1e-12": true,
+  "info: scored players without a history positive": 11
+}

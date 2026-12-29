@@ -1,0 +1,17 @@
+# Sensitivity analysis (report Section V-D, last column of Table III): one threshold changes at a time.
+# [name, config section, key, value]
+settings:
+  - [h=0, labels, pos_hours, 0.0]
+  - [h=5, labels, pos_hours, 5.0]
+  - [volume=10, explorer, volume, 10]
+  - [volume=30, explorer, volume, 30]
+  - [active=4, explorer, active_months, 4]
+  - [active=8, explorer, active_months, 8]
+  - [tagdiv=20, explorer, top_pct_entropy, 0.20]
+  - [tagdiv=33, explorer, top_pct_entropy, 0.33]
+  - [nicheshare=20, explorer, top_pct_nr, 0.20]
+  - [nicheshare=33, explorer, top_pct_nr, 0.33]
+  - [m=3, games, niche_min_pop, 3]
+  - [m=10, games, niche_min_pop, 10]
+# explorer counts of the exploratory data analysis (v0.2) for four of the settings, checked in the full run
+expected_explorers: {volume=10: 12135, volume=30: 10370, active=4: 17141, active=8: 6874}

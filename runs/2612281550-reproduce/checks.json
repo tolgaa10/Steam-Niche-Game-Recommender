@@ -1,0 +1,10 @@
+{
+  "11,802 players per group": true,
+  "differences set to 0 by rounding: ARP only and below 4e-7 (float32 noise)": true,
+  "K = 10: tests in the Holm family (12 comparisons x 6 metrics x 2 groups)": 144,
+  "K = 10: family size is 144": true,
+  "K = 10: largest number of non-zero pairs lost by rounding": 1723,
+  "K = 20: tests in the Holm family (12 comparisons x 6 metrics x 2 groups)": 144,
+  "K = 20: family size is 144": true,
+  "K = 20: largest number of non-zero pairs lost by rounding": 592
+}

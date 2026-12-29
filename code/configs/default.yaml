@@ -1,0 +1,110 @@
+# Every threshold, grid, seed and path of the final experiments (report: Tables III and IV, Sections III and IV).
+# Same values as config.json of v1.0. The sensitivity settings are in sensitivity.yaml, the numbers printed in the
+# report (used only for the comparison of run_all.py) in report_values.yaml.
+
+paths:                       # relative to the package folder (the parent of code/)
+  data: dataset              # Kaggle files, see data/README.md
+  cache: cache               # built by the code (about 7 GB for the full run); can be deleted at any time
+  runs: runs
+
+# Candidate games of a phase: at least one history review, or new (cold-new or warm-new, at least min_tags_new tags).
+# all_released is the rule used before v1.0 (every released game with min_tags_new tags); no reported number uses it.
+candidate_rule: reviewed_or_new
+
+selected:                    # selected by the five-seed validation (Table IV)
+  RecentPop_W: 60
+  ItemKNN_k: 200
+  EASE_reg: 50
+  alpha: 1                   # W-Hybrid
+  WG_lambda: 0.25            # W-Hybrid + RR-G
+  WP_lambda_max: 0.5         # W-Hybrid + RR-P
+  SG_rho: 0.1                # S-Hybrid-G
+  SG_lambda: 0.25            # S-Hybrid-G + RR-G
+  rho_max: 0.2               # S-Hybrid-P (proposed system)
+  lambda_max: 0.5            # S-Hybrid-P + RR-P (proposed system)
+
+sources:                     # run folders read by the default mode of run_all.py and by the single stage scripts
+  dataset_stats: 2612281537-dataset-stats
+  tune: 2612201833-tune-5seeds
+  test: 2612201900-test-all
+  ablation: 2612201915-ablation
+  sensitivity: 2612201925-sensitivity
+  demo: 2612201925-demo-export
+  reference: 2612202000-report-tables     # result tables of v1.0, the reference of the comparison
+
+split: {val_months: 3, test_months: 3}
+labels: {pos_hours: 2.0}
+players: {train_min: 5, elig_min: 10}
+games:
+  head_share: 0.20
+  niche_min_pop: 5
+  niche_min_pos_ratio: 0.70
+  new_days: 90
+  min_tags_new: 3
+  ease_min_pop: 20
+explorer:
+  volume: 20
+  active_months: 6
+  window_months: 12
+  top_pct: 0.25              # top share for tag diversity and for niche share
+  entropy_top_tags: 5
+
+eval:
+  Ks: [10, 20]
+  list_len: 20
+  seeds: [0, 1, 2, 3, 4]
+  tune_seed: 0
+  max_per_group: 50000
+  calibration_share: 0.20
+
+grids:
+  RecentPop: {param: W, values: [7, 14, 30, 60, 90]}
+  ItemKNN: {param: k, values: [25, 50, 100, 200, 400]}
+  EASE: {param: lambda, values: [50, 100, 500, 1000, 2000]}
+  Hybrid: {param: alpha, values: [0, 0.25, 0.5, 0.75, 1]}
+  GlobalReRank: {param: lambda, values: [0, 0.1, 0.25, 0.5, 1]}
+  PerPlayerReRank: {param: lambda_max, values: [0, 0.1, 0.25, 0.5, 1]}
+  SHybridGlobal: {param: rho, values: [0, 0.1, 0.2, 0.3, 0.5]}
+  SHybridPerPlayer: {param: rho_max, values: [0, 0.1, 0.2, 0.3, 0.5]}
+  SHybridGlobalReRank: {param: lambda, values: [0, 0.1, 0.25, 0.5, 1]}
+  SHybridPerPlayerReRank: {param: lambda_max, values: [0, 0.1, 0.25, 0.5, 1]}
+
+# Group rule for the re-rankings and the switching hybrids: a value is admissible when the five-seed mean validation
+# NDCG@10 of the explorers and of the mainstream players are each >= keep x the selected EASE's; the largest wins.
+switch: {keep: 0.95}
+
+significance:
+  metrics: [ndcg, niche_recall, new_recall, coldstrict_recall, arp, miscal]
+  alpha: 0.05
+  bootstrap: 10000
+  bootstrap_seed: 0
+  mainstream_seed: 0
+  round_decimals: 6
+
+demo: {seed: 0, explorers: 25, mainstream: 15, examples: 10, top_k: 10, top_tags: 5, top_games: 8, list_len: 20,
+       explain_tags: 3, explain_games: 2}
+
+compute: {batch_users: 1000, cooc_block: 1000, knn_kmax: 400}
+
+smoke:                       # --smoke: reviews of about 1 / user_mod of the players (hash of user_id), two values per grid
+  user_mod: 50
+  grids:
+    RecentPop: [7, 30]
+    ItemKNN: [50, 200]
+    EASE: [100, 1000]
+    Hybrid: [0, 0.5]
+    GlobalReRank: [0, 0.5]
+    PerPlayerReRank: [0, 0.5]
+    SHybridGlobal: [0, 0.2]
+    SHybridPerPlayer: [0, 0.2]
+    SHybridGlobalReRank: [0, 0.5]
+    SHybridPerPlayerReRank: [0, 0.5]
+
+expected_test_counts:        # Table II / III, from the exploratory data analysis (v0.2)
+  eligible: 221221
+  explorers: 11802
+  mainstream: 162124
+  ease_games: 23491
+  niche_games: 17838
+  cold_new: 1782
+  warm_new: 1615

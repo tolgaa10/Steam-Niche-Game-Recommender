@@ -1,0 +1,86 @@
+{
+  "match": true,
+  "rows": [
+    {
+      "what": "eligible",
+      "expected": 221221,
+      "got": 221221,
+      "ok": true
+    },
+    {
+      "what": "explorers",
+      "expected": 11802,
+      "got": 11802,
+      "ok": true
+    },
+    {
+      "what": "mainstream",
+      "expected": 162124,
+      "got": 162124,
+      "ok": true
+    },
+    {
+      "what": "ease_games",
+      "expected": 23491,
+      "got": 23491,
+      "ok": true
+    },
+    {
+      "what": "niche_games",
+      "expected": 17838,
+      "got": 17838,
+      "ok": true
+    },
+    {
+      "what": "cold_new",
+      "expected": 1782,
+      "got": 1782,
+      "ok": true
+    },
+    {
+      "what": "warm_new",
+      "expected": 1615,
+      "got": 1615,
+      "ok": true
+    }
+  ],
+  "meta": {
+    "phase": "test",
+    "smoke": false,
+    "candidate_rule": "reviewed_or_new",
+    "T": "2022-12-31",
+    "val_start": "2022-06-30",
+    "test_start": "2022-09-30",
+    "hist_end": "2022-09-30",
+    "win_end_incl": "2022-12-31",
+    "hist_end_day": 19265,
+    "win_end_excl_day": 19358,
+    "games_with_history": 36102,
+    "head_games": 7221,
+    "head_share_of_history_reviews": 0.9623677897327595,
+    "pop_of_head_cutoff_game": 269.0,
+    "niche_games": 17838,
+    "cold_new": 1782,
+    "warm_new": 1615,
+    "ease_games": 23491,
+    "universe_games": 37950,
+    "cold_new_with_history_reviews": 141,
+    "cold_new_strict": 1641,
+    "cold_new_in_ease": 74,
+    "cold_new_head": 20,
+    "cold_new_niche": 90,
+    "history_games_not_in_catalog": 0,
+    "history_reviews_on_games_not_in_catalog": 0,
+    "train_players": 1752700,
+    "train_positives": 15932804,
+    "eligible": 221221,
+    "explorers": 11802,
+    "mainstream": 162124,
+    "q_H": 0.586547413944173,
+    "q_NR": 0.025,
+    "nr_median": 0.0,
+    "target_positives_eligible": 441312,
+    "target_positives_not_in_candidates": 55026,
+    "n_tags_entropy": 439
+  }
+}

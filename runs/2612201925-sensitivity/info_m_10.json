@@ -1,0 +1,13 @@
+{
+  "setting": "m=10",
+  "eligible": 221221,
+  "explorers": 11885,
+  "mainstream": 162367,
+  "per_seed_per_group": 11885,
+  "niche_games": 15134,
+  "q_H": 0.586547413944173,
+  "q_NR": 0.024390243902439025,
+  "explorers_with_F0": 0,
+  "train_positives": 15932804,
+  "target_positives": 441312
+}

@@ -1,0 +1,25 @@
+# dataset (2.2 GB, see data/README.md) and intermediate files (about 7 GB)
+/dataset/
+/cache/
+
+# new runs; the runs behind the report are kept
+/runs/*-reproduce/
+!/runs/2612281550-reproduce/
+/runs/**/log.txt
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# credentials
+kaggle.json
+.env
+
+# system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

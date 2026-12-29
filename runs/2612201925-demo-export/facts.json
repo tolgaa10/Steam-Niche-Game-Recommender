@@ -1,0 +1,37 @@
+{
+  "top-10": {
+    "slot_games": 35,
+    "niche": 13,
+    "new": 9,
+    "niche_or_new": 22,
+    "cold_strict": 7,
+    "liked_in_test": 3,
+    "distinct_games": 28,
+    "tag_cbf_list_games": 500,
+    "tag_cbf_list_niche_or_new": 95
+  },
+  "top-20": {
+    "slot_games": 104,
+    "niche": 35,
+    "new": 33,
+    "niche_or_new": 66,
+    "cold_strict": 27,
+    "liked_in_test": 4,
+    "distinct_games": 83,
+    "tag_cbf_list_games": 1000,
+    "tag_cbf_list_niche_or_new": 203
+  },
+  "explorers_meeting_the_example_condition": 128,
+  "all explorers, top-10": {
+    "slot_games": 11802,
+    "niche_or_new": 7466,
+    "new": 2755,
+    "niche": 4965
+  },
+  "all explorers, top-20": {
+    "slot_games": 35318,
+    "niche_or_new": 22409,
+    "new": 7957,
+    "niche": 15292
+  }
+}

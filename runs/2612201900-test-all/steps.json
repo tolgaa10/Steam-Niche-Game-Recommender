@@ -1,0 +1,32 @@
+[
+  {
+    "step": "data_test_phase",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.34
+  },
+  {
+    "step": "cf_precompute_test",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.38
+  },
+  {
+    "step": "ease_inverse",
+    "seconds": 22.3,
+    "peak_rss_gb": 2.64
+  },
+  {
+    "step": "scoring_pass1",
+    "seconds": 700.0,
+    "peak_rss_gb": 3.83
+  },
+  {
+    "step": "scoring_pass2",
+    "seconds": 129.2,
+    "peak_rss_gb": 4.02
+  },
+  {
+    "step": "aggregate",
+    "seconds": 4.8,
+    "peak_rss_gb": 1.01
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "step": "data_test_phase",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.34
+  },
+  {
+    "step": "ease_inverse",
+    "seconds": 20.7,
+    "peak_rss_gb": 2.66
+  },
+  {
+    "step": "scoring",
+    "seconds": 528.4,
+    "peak_rss_gb": 3.83
+  },
+  {
+    "step": "aggregate",
+    "seconds": 1.5,
+    "peak_rss_gb": 0.77
+  }
+]

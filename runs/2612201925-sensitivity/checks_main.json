@@ -1,0 +1,7 @@
+{
+  "main: slot rule of the full system": true,
+  "main: mainstream F = 0 and lists equal EASE": true,
+  "main: EASE per-player metrics and lists equal the saved test result": true,
+  "main: SHybP_r0.2_l0.5 per-player metrics and lists equal the saved test result": true,
+  "main: all seed values equal the test run (max abs diff 9.9e-17)": true
+}

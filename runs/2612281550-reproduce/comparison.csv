@@ -1,0 +1,373 @@
+part,item,reference,computed,status
+1 result tables,table_tuning_seeds.csv,110 cells,110 equal (largest difference 0.0e+00),PASS
+1 result tables,table_main_K10.csv,533 cells,533 equal (largest difference 1.1e-16),PASS
+1 result tables,table_main_K20.csv,533 cells,533 equal (largest difference 1.1e-16),PASS
+1 result tables,table_paper_K10.csv,377 cells,377 equal (largest difference 1.1e-16),PASS
+1 result tables,table_ablation_K10.csv,1134 cells,1134 equal (largest difference 0.0e+00),PASS
+1 result tables,table_ablation_K20.csv,1134 cells,1134 equal (largest difference 0.0e+00),PASS
+1 result tables,significance_K10.csv,2880 cells,2880 equal (largest difference 0.0e+00),PASS
+1 result tables,significance_K20.csv,2880 cells,2880 equal (largest difference 0.0e+00),PASS
+1 result tables,significance_coverage.csv,432 cells,432 equal (largest difference 0.0e+00),PASS
+1 result tables,table_sensitivity.csv,767 cells,767 equal (largest difference 9.8e-15),PASS
+1 result tables,table_users_K10.md,294 cells,294 equal,PASS
+1 result tables,table_users_K20.md,294 cells,294 equal,PASS
+1 result tables,table_rq1.md,20 cells,20 equal,PASS
+1 result tables,table_significance_paper.md,117 cells,117 equal,PASS
+2 report tables,Table IV | RecentPop | Sel.,60,60,PASS
+2 report tables,Table IV | RecentPop | Obj. ×100,1.82±0.06,1.82±0.06,PASS
+2 report tables,Table IV | RecentPop | E / M (%),46 / 50,46 / 50,PASS
+2 report tables,Table IV | ItemKNN | Sel.,200,200,PASS
+2 report tables,Table IV | ItemKNN | Obj. ×100,3.25±0.08,3.25±0.08,PASS
+2 report tables,Table IV | ItemKNN | E / M (%),79 / 92,79 / 92,PASS
+2 report tables,Table IV | EASE | Sel.,50,50,PASS
+2 report tables,Table IV | EASE | Obj. ×100,3.73±0.08,3.73±0.08,PASS
+2 report tables,Table IV | EASE | E / M (%),100 / 100,100 / 100,PASS
+2 report tables,Table IV | W-Hybrid | Sel.,1,1,PASS
+2 report tables,Table IV | W-Hybrid | Obj. ×100,3.73±0.08,3.73±0.08,PASS
+2 report tables,Table IV | W-Hybrid | E / M (%),100 / 100,100 / 100,PASS
+2 report tables,Table IV | W-Hybrid + RR-G | Sel.,0.25,0.25,PASS
+2 report tables,Table IV | W-Hybrid + RR-G | Obj. ×100 (corrected),3.76±0.06,3.76±0.06,PASS
+2 report tables,Table IV | W-Hybrid + RR-G | E / M (%),102 / 100,102 / 100,PASS
+2 report tables,Table IV | W-Hybrid + RR-P | Sel.,0.5,0.5,PASS
+2 report tables,Table IV | W-Hybrid + RR-P | Obj. ×100,3.76±0.08,3.76±0.08,PASS
+2 report tables,Table IV | W-Hybrid + RR-P | E / M (%),102 / 100,102 / 100,PASS
+2 report tables,Table IV | S-Hybrid-G | Sel.,0.1,0.1,PASS
+2 report tables,Table IV | S-Hybrid-G | Obj. ×100,3.60±0.07,3.60±0.07,PASS
+2 report tables,Table IV | S-Hybrid-G | E / M (%),97 / 96,97 / 96,PASS
+2 report tables,Table IV | S-Hybrid-P | Sel.,0.2,0.2,PASS
+2 report tables,Table IV | S-Hybrid-P | Obj. ×100 (corrected),3.68±0.08,3.68±0.08,PASS
+2 report tables,Table IV | S-Hybrid-P | E / M (%),96 / 100,96 / 100,PASS
+2 report tables,Table IV | S-Hybrid-G + RR-G | Sel.,0.25,0.25,PASS
+2 report tables,Table IV | S-Hybrid-G + RR-G | Obj. ×100,3.63±0.06,3.63±0.06,PASS
+2 report tables,Table IV | S-Hybrid-G + RR-G | E / M (%),99 / 96,99 / 96,PASS
+2 report tables,Table IV | S-Hybrid-P + RR-P | Sel.,0.5,0.5,PASS
+2 report tables,Table IV | S-Hybrid-P + RR-P | Obj. ×100,3.71±0.08,3.71±0.08,PASS
+2 report tables,Table IV | S-Hybrid-P + RR-P | E / M (%),98 / 100,98 / 100,PASS
+2 report tables,Table V | Random | Expl. NDCG (corrected),0.01,0.01,PASS
+2 report tables,Table V | Random | Expl. Niche-R,0.01,0.01,PASS
+2 report tables,Table V | Random | Expl. New-R (corrected),0.02,0.02,PASS
+2 report tables,Table V | Random | Expl. CS-R (corrected),0.03,0.03,PASS
+2 report tables,Table V | Random | Expl. ARP,0.307,0.307,PASS
+2 report tables,Table V | Random | Expl. Cov.,0.861,0.861,PASS
+2 report tables,Table V | Random | Expl. Miscal.,0.319,0.319,PASS
+2 report tables,Table V | Random | Main. NDCG,0.02,0.02,PASS
+2 report tables,Table V | Random | Main. Niche-R,0.12,0.12,PASS
+2 report tables,Table V | Random | Main. New-R,0.06,0.06,PASS
+2 report tables,Table V | Random | Main. CS-R,0.02,0.02,PASS
+2 report tables,Table V | Random | Main. ARP,0.308,0.308,PASS
+2 report tables,Table V | Random | Main. Cov.,0.956,0.956,PASS
+2 report tables,Table V | Random | Main. Miscal.,0.649,0.649,PASS
+2 report tables,Table V | MostPop | Expl. NDCG,0.77,0.77,PASS
+2 report tables,Table V | MostPop | Expl. Niche-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Expl. New-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Expl. ARP,0.957,0.957,PASS
+2 report tables,Table V | MostPop | Expl. Cov.,0.000,0.000,PASS
+2 report tables,Table V | MostPop | Expl. Miscal.,0.852,0.852,PASS
+2 report tables,Table V | MostPop | Main. NDCG,1.52,1.52,PASS
+2 report tables,Table V | MostPop | Main. Niche-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Main. New-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | MostPop | Main. ARP,0.957,0.957,PASS
+2 report tables,Table V | MostPop | Main. Cov.,0.000,0.000,PASS
+2 report tables,Table V | MostPop | Main. Miscal.,0.693,0.693,PASS
+2 report tables,Table V | RecentPop | Expl. NDCG,2.01,2.01,PASS
+2 report tables,Table V | RecentPop | Expl. Niche-R,0.00,0.00,PASS
+2 report tables,Table V | RecentPop | Expl. New-R,0.83,0.83,PASS
+2 report tables,Table V | RecentPop | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | RecentPop | Expl. ARP,0.831,0.831,PASS
+2 report tables,Table V | RecentPop | Expl. Cov.,0.000,0.000,PASS
+2 report tables,Table V | RecentPop | Expl. Miscal.,0.321,0.321,PASS
+2 report tables,Table V | RecentPop | Main. NDCG,3.60,3.60,PASS
+2 report tables,Table V | RecentPop | Main. Niche-R,0.00,0.00,PASS
+2 report tables,Table V | RecentPop | Main. New-R,1.64,1.64,PASS
+2 report tables,Table V | RecentPop | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | RecentPop | Main. ARP,0.832,0.832,PASS
+2 report tables,Table V | RecentPop | Main. Cov.,0.000,0.000,PASS
+2 report tables,Table V | RecentPop | Main. Miscal.,0.118,0.118,PASS
+2 report tables,Table V | ItemKNN | Expl. NDCG,2.48,2.48,PASS
+2 report tables,Table V | ItemKNN | Expl. Niche-R,0.90,0.90,PASS
+2 report tables,Table V | ItemKNN | Expl. New-R,0.21,0.21,PASS
+2 report tables,Table V | ItemKNN | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | ItemKNN | Expl. ARP,0.744,0.744,PASS
+2 report tables,Table V | ItemKNN | Expl. Cov.,0.115,0.115,PASS
+2 report tables,Table V | ItemKNN | Expl. Miscal.,0.195,0.195,PASS
+2 report tables,Table V | ItemKNN | Main. NDCG,3.72,3.72,PASS
+2 report tables,Table V | ItemKNN | Main. Niche-R,0.48,0.48,PASS
+2 report tables,Table V | ItemKNN | Main. New-R,0.40,0.40,PASS
+2 report tables,Table V | ItemKNN | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | ItemKNN | Main. ARP,0.859,0.859,PASS
+2 report tables,Table V | ItemKNN | Main. Cov.,0.022,0.022,PASS
+2 report tables,Table V | ItemKNN | Main. Miscal.,0.136,0.136,PASS
+2 report tables,Table V | Tag-CBF | Expl. NDCG,0.50,0.50,PASS
+2 report tables,Table V | Tag-CBF | Expl. Niche-R,0.73,0.73,PASS
+2 report tables,Table V | Tag-CBF | Expl. New-R,0.63,0.63,PASS
+2 report tables,Table V | Tag-CBF | Expl. CS-R,0.65,0.65,PASS
+2 report tables,Table V | Tag-CBF | Expl. ARP (corrected),0.497,0.497,PASS
+2 report tables,Table V | Tag-CBF | Expl. Cov.,0.135,0.135,PASS
+2 report tables,Table V | Tag-CBF | Expl. Miscal.,0.178,0.178,PASS
+2 report tables,Table V | Tag-CBF | Main. NDCG,0.50,0.50,PASS
+2 report tables,Table V | Tag-CBF | Main. Niche-R,0.71,0.71,PASS
+2 report tables,Table V | Tag-CBF | Main. New-R,0.98,0.98,PASS
+2 report tables,Table V | Tag-CBF | Main. CS-R,1.09,1.09,PASS
+2 report tables,Table V | Tag-CBF | Main. ARP (corrected),0.547,0.547,PASS
+2 report tables,Table V | Tag-CBF | Main. Cov.,0.200,0.200,PASS
+2 report tables,Table V | Tag-CBF | Main. Miscal.,0.355,0.355,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. NDCG,3.00,3.00,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. Niche-R,0.63,0.63,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. New-R,0.12,0.12,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. ARP,0.808,0.808,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. Cov.,0.027,0.027,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Expl. Miscal.,0.194,0.194,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. Niche-R,0.22,0.22,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. New-R,0.30,0.30,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. ARP,0.861,0.861,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. Cov.,0.005,0.005,PASS
+2 report tables,Table V | EASE (= W-Hybrid) | Main. Miscal.,0.125,0.125,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. NDCG,3.02,3.02,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. Niche-R,0.97,0.97,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. New-R,0.17,0.17,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. ARP,0.781,0.781,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. Cov.,0.047,0.047,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Expl. Miscal.,0.149,0.149,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. NDCG,4.20,4.20,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. Niche-R,0.53,0.53,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. New-R,0.55,0.55,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. ARP,0.842,0.842,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. Cov.,0.016,0.016,PASS
+2 report tables,Table V | W-Hybrid + RR-G | Main. Miscal.,0.108,0.108,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. NDCG,3.03,3.03,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. Niche-R,1.37,1.37,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. New-R,0.32,0.32,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. ARP,0.747,0.747,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. Cov.,0.094,0.094,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Expl. Miscal.,0.116,0.116,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. Niche-R,0.22,0.22,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. New-R,0.30,0.30,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. ARP,0.861,0.861,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. Cov.,0.005,0.005,PASS
+2 report tables,Table V | W-Hybrid + RR-P | Main. Miscal.,0.125,0.125,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. NDCG,2.91,2.91,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. Niche-R,0.93,0.93,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. New-R,0.60,0.60,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. CS-R,0.71,0.71,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. ARP,0.719,0.719,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. Cov.,0.077,0.077,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Expl. Miscal.,0.092,0.092,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. NDCG,4.03,4.03,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. Niche-R,0.34,0.34,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. New-R,1.16,1.16,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. CS-R,1.19,1.19,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. ARP,0.775,0.775,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. Cov.,0.072,0.072,PASS
+2 report tables,Table V | S-Hybrid-G + RR-G | Main. Miscal.,0.087,0.087,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. NDCG,2.91,2.91,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. Niche-R,1.31,1.31,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. New-R,0.74,0.74,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. CS-R,0.71,0.71,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. ARP,0.693,0.693,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. Cov.,0.119,0.119,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Expl. Miscal.,0.075,0.075,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. Niche-R,0.22,0.22,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. New-R,0.30,0.30,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. CS-R,0.00,0.00,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. ARP,0.861,0.861,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. Cov.,0.005,0.005,PASS
+2 report tables,Table V | S-Hybrid-P + RR-P | Main. Miscal.,0.125,0.125,PASS
+2 report tables,Table VI | A0 | Expl. NDCG,2.91,2.91,PASS
+2 report tables,Table VI | A0 | Expl. Niche-R,1.31,1.31,PASS
+2 report tables,Table VI | A0 | Expl. New-R,0.74,0.74,PASS
+2 report tables,Table VI | A0 | Expl. CS-R,0.71,0.71,PASS
+2 report tables,Table VI | A0 | Expl. ARP,0.693,0.693,PASS
+2 report tables,Table VI | A0 | Expl. Cov.,0.119,0.119,PASS
+2 report tables,Table VI | A0 | Expl. Miscal.,0.075,0.075,PASS
+2 report tables,Table VI | A0 | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table VI | A1 | Expl. NDCG,3.03,3.03,PASS
+2 report tables,Table VI | A1 | Expl. Niche-R,1.37,1.37,PASS
+2 report tables,Table VI | A1 | Expl. New-R,0.32,0.32,PASS
+2 report tables,Table VI | A1 | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table VI | A1 | Expl. ARP,0.747,0.747,PASS
+2 report tables,Table VI | A1 | Expl. Cov.,0.094,0.094,PASS
+2 report tables,Table VI | A1 | Expl. Miscal.,0.116,0.116,PASS
+2 report tables,Table VI | A1 | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table VI | A2 | Expl. NDCG,2.88,2.88,PASS
+2 report tables,Table VI | A2 | Expl. Niche-R,0.59,0.59,PASS
+2 report tables,Table VI | A2 | Expl. New-R,0.53,0.53,PASS
+2 report tables,Table VI | A2 | Expl. CS-R,0.71,0.71,PASS
+2 report tables,Table VI | A2 | Expl. ARP,0.742,0.742,PASS
+2 report tables,Table VI | A2 | Expl. Cov.,0.059,0.059,PASS
+2 report tables,Table VI | A2 | Expl. Miscal.,0.116,0.116,PASS
+2 report tables,Table VI | A2 | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table VI | A3 | Expl. NDCG,3.00,3.00,PASS
+2 report tables,Table VI | A3 | Expl. Niche-R,0.63,0.63,PASS
+2 report tables,Table VI | A3 | Expl. New-R,0.12,0.12,PASS
+2 report tables,Table VI | A3 | Expl. CS-R,0.00,0.00,PASS
+2 report tables,Table VI | A3 | Expl. ARP,0.808,0.808,PASS
+2 report tables,Table VI | A3 | Expl. Cov.,0.027,0.027,PASS
+2 report tables,Table VI | A3 | Expl. Miscal.,0.194,0.194,PASS
+2 report tables,Table VI | A3 | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table VI | A4 | Expl. NDCG,2.77,2.77,PASS
+2 report tables,Table VI | A4 | Expl. Niche-R,1.22,1.22,PASS
+2 report tables,Table VI | A4 | Expl. New-R,0.89,0.89,PASS
+2 report tables,Table VI | A4 | Expl. CS-R,1.09,1.09,PASS
+2 report tables,Table VI | A4 | Expl. ARP,0.625,0.625,PASS
+2 report tables,Table VI | A4 | Expl. Cov.,0.143,0.143,PASS
+2 report tables,Table VI | A4 | Expl. Miscal.,0.060,0.060,PASS
+2 report tables,Table VI | A4 | Main. NDCG,3.61,3.61,PASS
+2 report tables,Table VI | A5 | Expl. NDCG,2.86,2.86,PASS
+2 report tables,Table VI | A5 | Expl. Niche-R,1.31,1.31,PASS
+2 report tables,Table VI | A5 | Expl. New-R,0.31,0.31,PASS
+2 report tables,Table VI | A5 | Expl. CS-R,0.004,0.004,PASS
+2 report tables,Table VI | A5 | Expl. ARP,0.693,0.693,PASS
+2 report tables,Table VI | A5 | Expl. Cov.,0.264,0.264,PASS
+2 report tables,Table VI | A5 | Expl. Miscal.,0.075,0.075,PASS
+2 report tables,Table VI | A5 | Main. NDCG,4.21,4.21,PASS
+2 report tables,Table VI | A6 | Expl. NDCG,2.43,2.43,PASS
+2 report tables,Table VI | A6 | Expl. Niche-R,1.31,1.31,PASS
+2 report tables,Table VI | A6 | Expl. New-R,0.77,0.77,PASS
+2 report tables,Table VI | A6 | Expl. CS-R,0.71,0.71,PASS
+2 report tables,Table VI | A6 | Expl. ARP,0.662,0.662,PASS
+2 report tables,Table VI | A6 | Expl. Cov.,0.154,0.154,PASS
+2 report tables,Table VI | A6 | Expl. Miscal.,0.100,0.100,PASS
+2 report tables,Table VI | A6 | Main. NDCG,3.72,3.72,PASS
+2 report tables,Table VII | A1 | Expl. NDCG,-0.12*** r -0.89,-0.12*** r -0.89,PASS
+2 report tables,Table VII | A1 | Expl. Niche-R,-0.07 r -1.00,-0.07 r -1.00,PASS
+2 report tables,Table VII | A1 | Expl. New-R,+0.41*** r +0.80,+0.41*** r +0.80,PASS
+2 report tables,Table VII | A1 | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | A1 | Main. NDCG,0,0,PASS
+2 report tables,Table VII | A2 | Expl. NDCG,+0.04 r +0.01,+0.04 r +0.01,PASS
+2 report tables,Table VII | A2 | Expl. Niche-R,+0.77*** r +1.00,+0.77*** r +1.00,PASS
+2 report tables,Table VII | A2 | Expl. New-R,+0.19** r +1.00,+0.19** r +1.00,PASS
+2 report tables,Table VII | A2 | Expl. CS-R,0,0,PASS
+2 report tables,Table VII | A2 | Main. NDCG,0,0,PASS
+2 report tables,Table VII | A3 | Expl. NDCG,-0.09*** r -0.17,-0.09*** r -0.17,PASS
+2 report tables,Table VII | A3 | Expl. Niche-R,+0.71*** r +1.00,+0.71*** r +1.00,PASS
+2 report tables,Table VII | A3 | Expl. New-R,+0.59*** r +1.00,+0.59*** r +1.00,PASS
+2 report tables,Table VII | A3 | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | A3 | Main. NDCG,0,0,PASS
+2 report tables,Table VII | A4 | Expl. NDCG,+0.14*** r +0.43,+0.14*** r +0.43,PASS
+2 report tables,Table VII | A4 | Expl. Niche-R,+0.05 r +0.78,+0.05 r +0.78,PASS
+2 report tables,Table VII | A4 | Expl. New-R,-0.21** r -0.69,-0.21** r -0.69,PASS
+2 report tables,Table VII | A4 | Expl. CS-R,-0.41*** r -1.00,-0.41*** r -1.00,PASS
+2 report tables,Table VII | A4 | Main. NDCG,+0.67*** r +0.57,+0.67*** r +0.57,PASS
+2 report tables,Table VII | A5 | Expl. NDCG,+0.05*** r +0.85,+0.05*** r +0.85,PASS
+2 report tables,Table VII | A5 | Expl. Niche-R,0,0,PASS
+2 report tables,Table VII | A5 | Expl. New-R,+0.42*** r +0.85,+0.42*** r +0.85,PASS
+2 report tables,Table VII | A5 | Expl. CS-R,+0.71*** r +0.85,+0.71*** r +0.85,PASS
+2 report tables,Table VII | A5 | Main. NDCG,0,0,PASS
+2 report tables,Table VII | A6 | Expl. NDCG,+0.51*** r +0.20,+0.51*** r +0.20,PASS
+2 report tables,Table VII | A6 | Expl. Niche-R,-0.05 r -0.16,-0.05 r -0.16,PASS
+2 report tables,Table VII | A6 | Expl. New-R,-0.04 r -0.12,-0.04 r -0.12,PASS
+2 report tables,Table VII | A6 | Expl. CS-R,0,0,PASS
+2 report tables,Table VII | A6 | Main. NDCG,+0.51*** r +0.13,+0.51*** r +0.13,PASS
+2 report tables,Table VII | MostPop | Expl. NDCG,+2.12*** r +0.61,+2.12*** r +0.61,PASS
+2 report tables,Table VII | MostPop | Expl. Niche-R,+1.39*** r +1.00,+1.39*** r +1.00,PASS
+2 report tables,Table VII | MostPop | Expl. New-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | MostPop | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | MostPop | Main. NDCG,+2.83*** r +0.55,+2.83*** r +0.55,PASS
+2 report tables,Table VII | RecentPop | Expl. NDCG,+0.88*** r +0.18,+0.88*** r +0.18,PASS
+2 report tables,Table VII | RecentPop | Expl. Niche-R,+1.39*** r +1.00,+1.39*** r +1.00,PASS
+2 report tables,Table VII | RecentPop | Expl. New-R,-0.21 r +0.05,-0.21 r +0.05,PASS
+2 report tables,Table VII | RecentPop | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | RecentPop | Main. NDCG,+0.89*** r +0.12,+0.89*** r +0.12,PASS
+2 report tables,Table VII | ItemKNN | Expl. NDCG,+0.46*** r +0.16,+0.46*** r +0.16,PASS
+2 report tables,Table VII | ItemKNN | Expl. Niche-R,+0.44 r +0.23,+0.44 r +0.23,PASS
+2 report tables,Table VII | ItemKNN | Expl. New-R,+0.51*** r +0.61,+0.51*** r +0.61,PASS
+2 report tables,Table VII | ItemKNN | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | ItemKNN | Main. NDCG,+0.51*** r +0.14,+0.51*** r +0.14,PASS
+2 report tables,Table VII | Tag-CBF | Expl. NDCG,+2.44*** r +0.75,+2.44*** r +0.75,PASS
+2 report tables,Table VII | Tag-CBF | Expl. Niche-R,+0.69* r +0.36,+0.69* r +0.36,PASS
+2 report tables,Table VII | Tag-CBF | Expl. New-R,+0.10 r +0.08,+0.10 r +0.08,PASS
+2 report tables,Table VII | Tag-CBF | Expl. CS-R,+0.06 r +0.03,+0.06 r +0.03,PASS
+2 report tables,Table VII | Tag-CBF | Main. NDCG,+3.85*** r +0.87,+3.85*** r +0.87,PASS
+2 report tables,Table VII | W-Hybrid + RR-G | Expl. NDCG,-0.12*** r -0.34,-0.12*** r -0.34,PASS
+2 report tables,Table VII | W-Hybrid + RR-G | Expl. Niche-R,+0.32*** r +1.00,+0.32*** r +1.00,PASS
+2 report tables,Table VII | W-Hybrid + RR-G | Expl. New-R,+0.53*** r +1.00,+0.53*** r +1.00,PASS
+2 report tables,Table VII | W-Hybrid + RR-G | Expl. CS-R,+0.72*** r +1.00,+0.72*** r +1.00,PASS
+2 report tables,Table VII | W-Hybrid + RR-G | Main. NDCG,+0.05 r +0.13,+0.05 r +0.13,PASS
+2 report tables,Table VII | S-Hybrid-G + RR-G | Expl. NDCG,-0.02*** r -0.23,-0.02*** r -0.23,PASS
+2 report tables,Table VII | S-Hybrid-G + RR-G | Expl. Niche-R,+0.40*** r +1.00,+0.40*** r +1.00,PASS
+2 report tables,Table VII | S-Hybrid-G + RR-G | Expl. New-R,+0.11 r +1.00,+0.11 r +1.00,PASS
+2 report tables,Table VII | S-Hybrid-G + RR-G | Expl. CS-R,0,0,PASS
+2 report tables,Table VII | S-Hybrid-G + RR-G | Main. NDCG,+0.23*** r +0.24,+0.23*** r +0.24,PASS
+"3 text, Tables II-III",reviews_players_games (Table II),"41.15 M / 13.78 M / 37,610","41.15 M / 13.78 M / 37,610",PASS
+"3 text, Tables II-III",review_period (Table II),2010-10-15 - 2022-12-31,2010-10-15 - 2022-12-31,PASS
+"3 text, Tables II-III",split_reviews (Table II),35.92 M / 2.18 M / 3.05 M,35.92 M / 2.18 M / 3.05 M,PASS
+"3 text, Tables II-III",positive_share_h0_h2_h5 (Table II),85.8% / 80.0% / 73.0%,85.8% / 80.0% / 73.0%,PASS
+"3 text, Tables II-III",eligible_explorers_mainstream (Table II),"221,221 / 11,802 / 162,124","221,221 / 11,802 / 162,124",PASS
+"3 text, Tables II-III","head_games (Table II, V-A)","7,221; 96.2%","7,221; 96.2%",PASS
+"3 text, Tables II-III",niche_games_m3_m5_m10 (Table II),"18,654 / 17,838 / 15,134","18,654 / 17,838 / 15,134",PASS
+"3 text, Tables II-III",new_games_cold_warm (Table II),"1,782 / 1,615","1,782 / 1,615",PASS
+"3 text, Tables II-III",ease_games (Table II),"23,491","23,491",PASS
+"3 text, Tables II-III",test_positives_all_niche_new (Table II),"2.40 M / 57,345 / 214,333","2.40 M / 57,345 / 214,333",PASS
+"3 text, Tables II-III",cutoffs_entropy_nr_nichepop (Table III) (corrected),0.587 / 0.025 / 269,0.587 / 0.025 / 269,PASS
+"3 text, Tables II-III",zero_hours_share (III-H),0.4%,0.4%,PASS
+"3 text, Tables II-III",validation_eligible_explorers_mainstream (IV-A),"161,876 / 9,652 / 116,784","161,876 / 9,652 / 116,784",PASS
+"3 text, Tables II-III",validation_ease_games (IV-A),"22,465","22,465",PASS
+"3 text, Tables II-III",positives_outside_candidates (IV-B),"55,026","55,026",PASS
+"3 text, Tables II-III",cold_strict_games (IV-B),"1,641","1,641",PASS
+"3 text, Tables II-III",players_per_mean_explorers (IV-B),"11,802 / 3,321 / 4,985 / 3,388","11,802 / 3,321 / 4,985 / 3,388",PASS
+"3 text, Tables II-III",players_per_mean_mainstream (IV-B),"11,802 / 511 / 1,889 / 1,118","11,802 / 511 / 1,889 / 1,118",PASS
+"3 text, Tables II-III",rq1_niche_share_explorers (IV-C),0.106 ± 0.002,0.106 ± 0.002,PASS
+"3 text, Tables II-III",rq1_niche_share_mainstream (IV-C),0.027 ± 0.001,0.027 ± 0.001,PASS
+"3 text, Tables II-III",rq1_new_share_explorers (IV-C),0.214 ± 0.001,0.214 ± 0.001,PASS
+"3 text, Tables II-III",rq1_new_share_mainstream (IV-C),0.108 ± 0.002,0.108 ± 0.002,PASS
+"3 text, Tables II-III","rq1_ratio_niche_new (Abstract, V-A)",4 / 2,4 / 2,PASS
+"3 text, Tables II-III",ndcg_ease (IV-C),3.00 ± 0.09 / 4.21 ± 0.07,3.00 ± 0.09 / 4.21 ± 0.07,PASS
+"3 text, Tables II-III",niche_r_itemknn_ease_tagcbf (IV-C),0.90 ± 0.19 / 0.63 ± 0.16 / 0.73 ± 0.17,0.90 ± 0.19 / 0.63 ± 0.16 / 0.73 ± 0.17,PASS
+"3 text, Tables II-III",new_r_recentpop (IV-C),0.83 ± 0.15 / 1.64 ± 0.22,0.83 ± 0.15 / 1.64 ± 0.22,PASS
+"3 text, Tables II-III",cs_r_tagcbf (IV-C),0.65 ± 0.13,0.65 ± 0.13,PASS
+"3 text, Tables II-III",cs_r_switching (IV-C),0.71 ± 0.17,0.71 ± 0.17,PASS
+"3 text, Tables II-III",cs_r_of_cf_and_popularity_models (IV-C),0,0,PASS
+"3 text, Tables II-III",niche_r_rr_global_perplayer (IV-C),0.97 ± 0.20 / 1.37 ± 0.19,0.97 ± 0.20 / 1.37 ± 0.19,PASS
+"3 text, Tables II-III",ndcg_mainstream_global_lambda_0.5 (IV-C),3.78 ± 0.07,3.78 ± 0.07,PASS
+"3 text, Tables II-III",system_ndcg_niche_new_cs (IV-C),2.91 ± 0.07 / 1.31 ± 0.17 / 0.74 ± 0.09 / 0.71 ± 0.17,2.91 ± 0.07 / 1.31 ± 0.17 / 0.74 ± 0.09 / 0.71 ± 0.17,PASS
+"3 text, Tables II-III",system_ndcg_share_of_ease (IV-C),97%,97%,PASS
+"3 text, Tables II-III",sg_rrg_mainstream_ndcg (IV-C),4.03 ± 0.06,4.03 ± 0.06,PASS
+"3 text, Tables II-III",sg_rrg_mainstream_share_of_ease (IV-C),96%,96%,PASS
+"3 text, Tables II-III","a4_mainstream_loss (IV-D, V-A)",14%,14%,PASS
+"3 text, Tables II-III",a6_loss_explorers_mainstream (IV-D) (corrected),16% / 12%,16% / 12%,PASS
+"3 text, Tables II-III","a5_coverage_factor (IV-D, V-A)",2,2,PASS
+"3 text, Tables II-III",tests_in_holm_family (IV-E),144,144,PASS
+"3 text, Tables II-III",vs_ease_ndcg_ci (IV-E),-0.15 to -0.03,-0.15 to -0.03,PASS
+"3 text, Tables II-III","vs_ease_ndcg_relative (Abstract, IV-E)",-3.0%,-3.0%,PASS
+"3 text, Tables II-III",vs_ease_ndcg_r (IV-E),-0.17,-0.17,PASS
+"3 text, Tables II-III",vs_ease_niche_r_relative (IV-E),+103%,+103%,PASS
+"3 text, Tables II-III",vs_ease_players_with_other_hit_niche_new_cs (IV-E),42 / 51 / 36,42 / 51 / 36,PASS
+"3 text, Tables II-III",vs_ease_all_in_favour_of_system (IV-E),yes,yes,PASS
+"3 text, Tables II-III","a1_ndcg_relative (IV-E, V-A)",-4.0%,-4.0%,PASS
+"3 text, Tables II-III",a5_players_with_other_hit (IV-E),39,39,PASS
+"3 text, Tables II-III",vs_sg_rrg_ndcg_ci (IV-E),-0.05 to 0.02,-0.05 to 0.02,PASS
+"3 text, Tables II-III",miscal_reduction (Abstract),61%,61%,PASS
+"3 text, Tables II-III",new_r_more_than_five_fold (Abstract),yes,yes,PASS
+"3 text, Tables II-III",coverage_factor_to_ease (V-A),4,4,PASS
+"3 text, Tables II-III",target_share_of_explorer_ease_lists (V-A),1.9%,1.9%,PASS
+"3 text, Tables II-III",tagcbf_less_accurate_on_validation (V-B),6,6,PASS
+"3 text, Tables II-III",warm_recall_recentpop_system (V-B),1.98 / 0.72,1.98 / 0.72,PASS
+"3 text, Tables II-III",sensitivity_settings_raised_in_all_seeds (V-D),12 / 12,12 / 12,PASS
+"3 text, Tables II-III",sensitivity_ndcg_kept (V-D),96% to 99%,96% to 99%,PASS
+"3 text, Tables II-III",sensitivity_niche_share_ratio (V-D) (corrected),2.5 to 4.6,2.5 to 4.6,PASS
+"3 text, Tables II-III",sensitivity_new_share_ratio (V-D),1.5 to 2.2,1.5 to 2.2,PASS
+"3 text, Tables II-III",catalog_games (III-A),"50,872","50,872",PASS
+"3 text, Tables II-III",duplicate_pairs (III-D),21,21,PASS
+"3 text, Tables II-III",test_positives_on_unseen_games (III-D),16.4%,16.4%,PASS
+"3 text, Tables II-III",eligible_without_niche_positive (III-E),73.3%; median 0,73.3%; median 0,PASS
+"3 text, Tables II-III",fewest_reviews_of_a_head_game (III-E),269,269,PASS
+"3 text, Tables II-III",cold_new_dropped_for_tags (III-H),174,174,PASS
+"3 text, Tables II-III",zero_hours_reviews (III-H),"176,329","176,329",PASS
+"3 text, Tables II-III",a4_tagcbf_games_per_top10 (IV-D),2,2,PASS
+"3 text, Tables II-III",system_recall_niche_new (V-B),1.3% / 0.7%,1.3% / 0.7%,PASS
+"3 text, Tables II-III",settings_with_niche_share_cutoff_zero (V-D),"h=5, nicheshare=33","h=5, nicheshare=33",PASS
+4 per-seed values,"test run, agg_seeds.csv",4880 values,4880 equal,PASS
+4 per-seed values,"ablation, agg_seeds.csv",1680 values,1680 equal,PASS
+4 per-seed values,"RQ1 shares, rq1_seeds.csv",30 values,30 equal,PASS
+5 figure,fig_rerank_lambda.png,2040 x 1050 pixels,0.000% of the pixels differ,PASS

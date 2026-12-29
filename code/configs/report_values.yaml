@@ -1,0 +1,137 @@
+# Numbers printed in the report v1.0 (Tables IV-VII and the text), only used by run_all.py for the comparison.
+# Units as printed: NDCG and recalls x100, differences x100. Minus signs and dashes are written as "-".
+#
+# errata / errata_text: numbers that report v1.0 prints wrongly. The result files of v1.0 (runs/*-report-tables) hold the
+# correct values; the comparison uses `correct` and lists all of them in every comparison report. The tables and texts
+# below show the numbers exactly as printed in v1.0.
+errata:
+  - {table: V, row: Random, column: Expl. NDCG, printed_v1_0: "0.03", correct: "0.01", reason: does not match the result files}
+  - {table: V, row: Random, column: Expl. New-R, printed_v1_0: "0.01", correct: "0.02", reason: does not match the result files}
+  - {table: V, row: Random, column: Expl. CS-R, printed_v1_0: "0.02", correct: "0.03", reason: does not match the result files}
+  - {table: V, row: Tag-CBF, column: Expl. ARP, printed_v1_0: "0.547", correct: "0.497", reason: exchanged with the mainstream value}
+  - {table: V, row: Tag-CBF, column: Main. ARP, printed_v1_0: "0.497", correct: "0.547", reason: exchanged with the explorer value}
+  - {table: IV, row: W-Hybrid + RR-G, column: "Obj. ×100", printed_v1_0: "3.76±0.07", correct: "3.76±0.06", reason: "rounded twice: std 0.0646 -> 0.065 -> 0.07"}
+  - {table: IV, row: S-Hybrid-P, column: "Obj. ×100", printed_v1_0: "3.67±0.08", correct: "3.68±0.08", reason: "rounded twice: mean 3.6755 -> 3.675 -> 3.67"}
+errata_text:
+  a6_loss_explorers_mainstream: {correct: "16% / 12%", reason: "rounded twice: 16.497% -> 16.5% -> 17%"}
+  sensitivity_niche_share_ratio: {correct: "2.5 to 4.6", reason: "rounded twice: 4.647 -> 4.65 -> 4.7 (niche share top 20%)"}
+  cutoffs_entropy_nr_nichepop: {correct: "0.587 / 0.025 / 269", reason: "ties at the head cut-off were not considered: a niche game has at most 269 reviews, not 268 (see the note on ties)"}
+
+table_IV:   # columns: selected value, objective x100 (mean±std), explorer / mainstream NDCG@10 as % of EASE
+  "RecentPop": ["60", "1.82±0.06", "46 / 50"]
+  "ItemKNN": ["200", "3.25±0.08", "79 / 92"]
+  "EASE": ["50", "3.73±0.08", "100 / 100"]
+  "W-Hybrid": ["1", "3.73±0.08", "100 / 100"]
+  "W-Hybrid + RR-G": ["0.25", "3.76±0.07", "102 / 100"]
+  "W-Hybrid + RR-P": ["0.5", "3.76±0.08", "102 / 100"]
+  "S-Hybrid-G": ["0.1", "3.60±0.07", "97 / 96"]
+  "S-Hybrid-P": ["0.2", "3.67±0.08", "96 / 100"]
+  "S-Hybrid-G + RR-G": ["0.25", "3.63±0.06", "99 / 96"]
+  "S-Hybrid-P + RR-P": ["0.5", "3.71±0.08", "98 / 100"]
+
+table_V:    # columns: NDCG, Niche-R, New-R, CS-R, ARP, Cov., Miscal. of the explorers, then of the mainstream players
+  "Random": ["0.03", "0.01", "0.01", "0.02", "0.307", "0.861", "0.319", "0.02", "0.12", "0.06", "0.02", "0.308", "0.956", "0.649"]
+  "MostPop": ["0.77", "0.00", "0.00", "0.00", "0.957", "0.000", "0.852", "1.52", "0.00", "0.00", "0.00", "0.957", "0.000", "0.693"]
+  "RecentPop": ["2.01", "0.00", "0.83", "0.00", "0.831", "0.000", "0.321", "3.60", "0.00", "1.64", "0.00", "0.832", "0.000", "0.118"]
+  "ItemKNN": ["2.48", "0.90", "0.21", "0.00", "0.744", "0.115", "0.195", "3.72", "0.48", "0.40", "0.00", "0.859", "0.022", "0.136"]
+  "Tag-CBF": ["0.50", "0.73", "0.63", "0.65", "0.547", "0.135", "0.178", "0.50", "0.71", "0.98", "1.09", "0.497", "0.200", "0.355"]
+  "EASE (= W-Hybrid)": ["3.00", "0.63", "0.12", "0.00", "0.808", "0.027", "0.194", "4.21", "0.22", "0.30", "0.00", "0.861", "0.005", "0.125"]
+  "W-Hybrid + RR-G": ["3.02", "0.97", "0.17", "0.00", "0.781", "0.047", "0.149", "4.20", "0.53", "0.55", "0.00", "0.842", "0.016", "0.108"]
+  "W-Hybrid + RR-P": ["3.03", "1.37", "0.32", "0.00", "0.747", "0.094", "0.116", "4.21", "0.22", "0.30", "0.00", "0.861", "0.005", "0.125"]
+  "S-Hybrid-G + RR-G": ["2.91", "0.93", "0.60", "0.71", "0.719", "0.077", "0.092", "4.03", "0.34", "1.16", "1.19", "0.775", "0.072", "0.087"]
+  "S-Hybrid-P + RR-P": ["2.91", "1.31", "0.74", "0.71", "0.693", "0.119", "0.075", "4.21", "0.22", "0.30", "0.00", "0.861", "0.005", "0.125"]
+
+table_VI:   # columns: the seven metrics of the explorers, NDCG of the mainstream players
+  "A0": ["2.91", "1.31", "0.74", "0.71", "0.693", "0.119", "0.075", "4.21"]   # A0 Full system†
+  "A1": ["3.03", "1.37", "0.32", "0.00", "0.747", "0.094", "0.116", "4.21"]   # A1 − switching
+  "A2": ["2.88", "0.59", "0.53", "0.71", "0.742", "0.059", "0.116", "4.21"]   # A2 − re-ranking
+  "A3": ["3.00", "0.63", "0.12", "0.00", "0.808", "0.027", "0.194", "4.21"]   # A3 EASE
+  "A4": ["2.77", "1.22", "0.89", "1.09", "0.625", "0.143", "0.060", "3.61"]   # A4 F = 1 for all
+  "A5": ["2.86", "1.31", "0.31", "0.004", "0.693", "0.264", "0.075", "4.21"]   # A5 random slot
+  "A6": ["2.43", "1.31", "0.77", "0.71", "0.662", "0.154", "0.100", "3.72"]   # A6 ItemKNN
+
+table_VII:  # columns: explorers NDCG, Niche-R, New-R, CS-R, mainstream NDCG; "difference(stars) r", "0" = no non-zero pair
+  "A1": ["-0.12*** r -0.89", "-0.07 r -1.00", "+0.41*** r +0.80", "+0.72*** r +1.00", "0"]   # A0 vs A1 - switching
+  "A2": ["+0.04 r +0.01", "+0.77*** r +1.00", "+0.19** r +1.00", "0", "0"]   # A0 vs A2 - re-ranking
+  "A3": ["-0.09*** r -0.17", "+0.71*** r +1.00", "+0.59*** r +1.00", "+0.72*** r +1.00", "0"]   # A0 vs A3 EASE
+  "A4": ["+0.14*** r +0.43", "+0.05 r +0.78", "-0.21** r -0.69", "-0.41*** r -1.00", "+0.67*** r +0.57"]   # A0 vs A4 F = 1 for all
+  "A5": ["+0.05*** r +0.85", "0", "+0.42*** r +0.85", "+0.71*** r +0.85", "0"]   # A0 vs A5 random slot
+  "A6": ["+0.51*** r +0.20", "-0.05 r -0.16", "-0.04 r -0.12", "0", "+0.51*** r +0.13"]   # A0 vs A6 ItemKNN core
+  "MostPop": ["+2.12*** r +0.61", "+1.39*** r +1.00", "+0.72*** r +1.00", "+0.72*** r +1.00", "+2.83*** r +0.55"]   # A0 vs MostPop
+  "RecentPop": ["+0.88*** r +0.18", "+1.39*** r +1.00", "-0.21 r +0.05", "+0.72*** r +1.00", "+0.89*** r +0.12"]   # A0 vs RecentPop
+  "ItemKNN": ["+0.46*** r +0.16", "+0.44 r +0.23", "+0.51*** r +0.61", "+0.72*** r +1.00", "+0.51*** r +0.14"]   # A0 vs ItemKNN
+  "Tag-CBF": ["+2.44*** r +0.75", "+0.69* r +0.36", "+0.10 r +0.08", "+0.06 r +0.03", "+3.85*** r +0.87"]   # A0 vs Tag-CBF
+  "W-Hybrid + RR-G": ["-0.12*** r -0.34", "+0.32*** r +1.00", "+0.53*** r +1.00", "+0.72*** r +1.00", "+0.05 r +0.13"]   # A0 vs W-Hybrid + RR-G
+  "S-Hybrid-G + RR-G": ["-0.02*** r -0.23", "+0.40*** r +1.00", "+0.11 r +1.00", "0", "+0.23*** r +0.24"]   # A0 vs S-Hybrid-G + RR-G
+
+# Numbers of the text and of Tables II and III: id: [place in the report, printed value]. The ids are computed in
+# src/compare.py (text_values). NDCG and recalls x100.
+text:
+  reviews_players_games: ["Table II", "41.15 M / 13.78 M / 37,610"]
+  review_period: ["Table II", "2010-10-15 - 2022-12-31"]
+  split_reviews: ["Table II", "35.92 M / 2.18 M / 3.05 M"]
+  positive_share_h0_h2_h5: ["Table II", "85.8% / 80.0% / 73.0%"]
+  eligible_explorers_mainstream: ["Table II", "221,221 / 11,802 / 162,124"]
+  head_games: ["Table II, V-A", "7,221; 96.2%"]
+  niche_games_m3_m5_m10: ["Table II", "18,654 / 17,838 / 15,134"]
+  new_games_cold_warm: ["Table II", "1,782 / 1,615"]
+  ease_games: ["Table II", "23,491"]
+  test_positives_all_niche_new: ["Table II", "2.40 M / 57,345 / 214,333"]
+  cutoffs_entropy_nr_nichepop: ["Table III", "0.587 / 0.025 / 268"]
+  zero_hours_share: ["III-H", "0.4%"]
+  validation_eligible_explorers_mainstream: ["IV-A", "161,876 / 9,652 / 116,784"]
+  validation_ease_games: ["IV-A", "22,465"]
+  positives_outside_candidates: ["IV-B", "55,026"]
+  cold_strict_games: ["IV-B", "1,641"]
+  players_per_mean_explorers: ["IV-B", "11,802 / 3,321 / 4,985 / 3,388"]
+  players_per_mean_mainstream: ["IV-B", "11,802 / 511 / 1,889 / 1,118"]
+  rq1_niche_share_explorers: ["IV-C", "0.106 ± 0.002"]
+  rq1_niche_share_mainstream: ["IV-C", "0.027 ± 0.001"]
+  rq1_new_share_explorers: ["IV-C", "0.214 ± 0.001"]
+  rq1_new_share_mainstream: ["IV-C", "0.108 ± 0.002"]
+  rq1_ratio_niche_new: ["Abstract, V-A", "4 / 2"]
+  ndcg_ease: ["IV-C", "3.00 ± 0.09 / 4.21 ± 0.07"]
+  niche_r_itemknn_ease_tagcbf: ["IV-C", "0.90 ± 0.19 / 0.63 ± 0.16 / 0.73 ± 0.17"]
+  new_r_recentpop: ["IV-C", "0.83 ± 0.15 / 1.64 ± 0.22"]
+  cs_r_tagcbf: ["IV-C", "0.65 ± 0.13"]
+  cs_r_switching: ["IV-C", "0.71 ± 0.17"]
+  cs_r_of_cf_and_popularity_models: ["IV-C", "0"]
+  niche_r_rr_global_perplayer: ["IV-C", "0.97 ± 0.20 / 1.37 ± 0.19"]
+  ndcg_mainstream_global_lambda_0.5: ["IV-C", "3.78 ± 0.07"]
+  system_ndcg_niche_new_cs: ["IV-C", "2.91 ± 0.07 / 1.31 ± 0.17 / 0.74 ± 0.09 / 0.71 ± 0.17"]
+  system_ndcg_share_of_ease: ["IV-C", "97%"]
+  sg_rrg_mainstream_ndcg: ["IV-C", "4.03 ± 0.06"]
+  sg_rrg_mainstream_share_of_ease: ["IV-C", "96%"]
+  a4_mainstream_loss: ["IV-D, V-A", "14%"]
+  a6_loss_explorers_mainstream: ["IV-D", "17% / 12%"]
+  a5_coverage_factor: ["IV-D, V-A", "2"]
+  tests_in_holm_family: ["IV-E", "144"]
+  vs_ease_ndcg_ci: ["IV-E", "-0.15 to -0.03"]
+  vs_ease_ndcg_relative: ["Abstract, IV-E", "-3.0%"]
+  vs_ease_ndcg_r: ["IV-E", "-0.17"]
+  vs_ease_niche_r_relative: ["IV-E", "+103%"]
+  vs_ease_players_with_other_hit_niche_new_cs: ["IV-E", "42 / 51 / 36"]
+  vs_ease_all_in_favour_of_system: ["IV-E", "yes"]
+  a1_ndcg_relative: ["IV-E, V-A", "-4.0%"]
+  a5_players_with_other_hit: ["IV-E", "39"]
+  vs_sg_rrg_ndcg_ci: ["IV-E", "-0.05 to 0.02"]
+  miscal_reduction: ["Abstract", "61%"]
+  new_r_more_than_five_fold: ["Abstract", "yes"]
+  coverage_factor_to_ease: ["V-A", "4"]
+  target_share_of_explorer_ease_lists: ["V-A", "1.9%"]
+  tagcbf_less_accurate_on_validation: ["V-B", "6"]
+  warm_recall_recentpop_system: ["V-B", "1.98 / 0.72"]
+  sensitivity_settings_raised_in_all_seeds: ["V-D", "12 / 12"]
+  sensitivity_ndcg_kept: ["V-D", "96% to 99%"]
+  sensitivity_niche_share_ratio: ["V-D", "2.5 to 4.7"]
+  sensitivity_new_share_ratio: ["V-D", "1.5 to 2.2"]
+  catalog_games: ["III-A", "50,872"]
+  duplicate_pairs: ["III-D", "21"]
+  test_positives_on_unseen_games: ["III-D", "16.4%"]
+  eligible_without_niche_positive: ["III-E", "73.3%; median 0"]
+  fewest_reviews_of_a_head_game: ["III-E", "269"]
+  cold_new_dropped_for_tags: ["III-H", "174"]
+  zero_hours_reviews: ["III-H", "176,329"]
+  a4_tagcbf_games_per_top10: ["IV-D", "2"]
+  system_recall_niche_new: ["V-B", "1.3% / 0.7%"]
+  settings_with_niche_share_cutoff_zero: ["V-D", "h=5, nicheshare=33"]

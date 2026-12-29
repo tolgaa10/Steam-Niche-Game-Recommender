@@ -1,0 +1,12 @@
+# Versions of the runs behind the report (runs/2612202000-report-tables/env.json); Python 3.14.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.10.0
+pyarrow==26.0.1
+matplotlib==3.10.9
+psutil==7.2.2
+PyYAML==6.0.3
+# tests and dataset download only
+pytest==9.2.0
+kaggle==2.2.6

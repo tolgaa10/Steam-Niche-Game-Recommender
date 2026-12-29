@@ -1,0 +1,137 @@
+[
+  {
+    "step": "build_phases",
+    "seconds": 119.7,
+    "peak_rss_gb": 2.27
+  },
+  {
+    "step": "main: model",
+    "seconds": 31.0,
+    "peak_rss_gb": 2.76
+  },
+  {
+    "step": "main: scoring",
+    "seconds": 137.9,
+    "peak_rss_gb": 3.84
+  },
+  {
+    "step": "volume=10: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.78
+  },
+  {
+    "step": "volume=10: scoring",
+    "seconds": 124.9,
+    "peak_rss_gb": 3.87
+  },
+  {
+    "step": "volume=30: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.78
+  },
+  {
+    "step": "volume=30: scoring",
+    "seconds": 111.4,
+    "peak_rss_gb": 3.86
+  },
+  {
+    "step": "active=4: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.58
+  },
+  {
+    "step": "active=4: scoring",
+    "seconds": 170.7,
+    "peak_rss_gb": 3.67
+  },
+  {
+    "step": "active=8: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.58
+  },
+  {
+    "step": "active=8: scoring",
+    "seconds": 77.0,
+    "peak_rss_gb": 3.66
+  },
+  {
+    "step": "tagdiv=20: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.58
+  },
+  {
+    "step": "tagdiv=20: scoring",
+    "seconds": 120.9,
+    "peak_rss_gb": 3.66
+  },
+  {
+    "step": "tagdiv=33: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.49
+  },
+  {
+    "step": "tagdiv=33: scoring",
+    "seconds": 140.3,
+    "peak_rss_gb": 3.58
+  },
+  {
+    "step": "nicheshare=20: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.5
+  },
+  {
+    "step": "nicheshare=20: scoring",
+    "seconds": 91.8,
+    "peak_rss_gb": 3.57
+  },
+  {
+    "step": "nicheshare=33: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.45
+  },
+  {
+    "step": "nicheshare=33: scoring",
+    "seconds": 229.4,
+    "peak_rss_gb": 3.55
+  },
+  {
+    "step": "m=3: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.45
+  },
+  {
+    "step": "m=3: scoring",
+    "seconds": 133.1,
+    "peak_rss_gb": 3.53
+  },
+  {
+    "step": "m=10: model",
+    "seconds": 0.3,
+    "peak_rss_gb": 2.45
+  },
+  {
+    "step": "m=10: scoring",
+    "seconds": 134.1,
+    "peak_rss_gb": 3.53
+  },
+  {
+    "step": "h=0: model",
+    "seconds": 65.7,
+    "peak_rss_gb": 3.3
+  },
+  {
+    "step": "h=0: scoring",
+    "seconds": 113.0,
+    "peak_rss_gb": 3.91
+  },
+  {
+    "step": "h=5: model",
+    "seconds": 55.8,
+    "peak_rss_gb": 3.19
+  },
+  {
+    "step": "h=5: scoring",
+    "seconds": 209.9,
+    "peak_rss_gb": 3.9
+  }
+]

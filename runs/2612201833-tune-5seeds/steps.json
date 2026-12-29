@@ -1,0 +1,127 @@
+[
+  {
+    "step": "data_val_phase",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.32
+  },
+  {
+    "step": "cf_precompute_val",
+    "seconds": 40.3,
+    "peak_rss_gb": 2.71
+  },
+  {
+    "step": "val_baselines",
+    "seconds": 280.5,
+    "peak_rss_gb": 0.84
+  },
+  {
+    "step": "val_recentpop",
+    "seconds": 73.4,
+    "peak_rss_gb": 0.68
+  },
+  {
+    "step": "val_itemknn_k25",
+    "seconds": 37.6,
+    "peak_rss_gb": 0.72
+  },
+  {
+    "step": "val_itemknn_k50",
+    "seconds": 40.6,
+    "peak_rss_gb": 0.7
+  },
+  {
+    "step": "val_itemknn_k100",
+    "seconds": 44.4,
+    "peak_rss_gb": 0.7
+  },
+  {
+    "step": "val_itemknn_k200",
+    "seconds": 46.9,
+    "peak_rss_gb": 0.79
+  },
+  {
+    "step": "val_itemknn_k400",
+    "seconds": 44.9,
+    "peak_rss_gb": 0.82
+  },
+  {
+    "step": "val_ease_inverse_l50",
+    "seconds": 20.4,
+    "peak_rss_gb": 2.41
+  },
+  {
+    "step": "val_ease_l50",
+    "seconds": 36.6,
+    "peak_rss_gb": 2.71
+  },
+  {
+    "step": "val_ease_inverse_l100",
+    "seconds": 20.6,
+    "peak_rss_gb": 2.43
+  },
+  {
+    "step": "val_ease_l100",
+    "seconds": 35.1,
+    "peak_rss_gb": 2.73
+  },
+  {
+    "step": "val_ease_inverse_l500",
+    "seconds": 20.3,
+    "peak_rss_gb": 2.44
+  },
+  {
+    "step": "val_ease_l500",
+    "seconds": 35.1,
+    "peak_rss_gb": 2.73
+  },
+  {
+    "step": "val_ease_inverse_l1000",
+    "seconds": 20.0,
+    "peak_rss_gb": 2.44
+  },
+  {
+    "step": "val_ease_l1000",
+    "seconds": 34.8,
+    "peak_rss_gb": 2.73
+  },
+  {
+    "step": "val_ease_inverse_l2000",
+    "seconds": 19.8,
+    "peak_rss_gb": 2.43
+  },
+  {
+    "step": "val_ease_l2000",
+    "seconds": 34.8,
+    "peak_rss_gb": 2.73
+  },
+  {
+    "step": "val_ease_set_selected",
+    "seconds": 19.9,
+    "peak_rss_gb": 2.43
+  },
+  {
+    "step": "val_hybrid",
+    "seconds": 163.5,
+    "peak_rss_gb": 3.24
+  },
+  {
+    "step": "val_rerank",
+    "seconds": 237.9,
+    "peak_rss_gb": 3.36
+  },
+  {
+    "step": "val_shybrid_global",
+    "seconds": 73.5,
+    "peak_rss_gb": 3.45
+  },
+  {
+    "step": "val_shybrid_perplayer",
+    "seconds": 70.7,
+    "peak_rss_gb": 3.45
+  },
+  {
+    "step": "val_shybrid_rerank",
+    "seconds": 184.1,
+    "peak_rss_gb": 3.48
+  }
+]

@@ -1,0 +1,384 @@
+{
+  "selected": {
+    "RecentPop": 60,
+    "ItemKNN": 200,
+    "EASE": 50,
+    "Hybrid": 1,
+    "GlobalReRank": 0.25,
+    "PerPlayerReRank": 0.5,
+    "SHybridGlobal": 0.1,
+    "SHybridPerPlayer": 0.2,
+    "SHybridGlobalReRank": 0.25,
+    "SHybridPerPlayerReRank": 0.5
+  },
+  "earlier_selected": {
+    "RecentPop": 60,
+    "ItemKNN": 200,
+    "EASE": 50,
+    "Hybrid": 1,
+    "GlobalReRank": 0.25,
+    "PerPlayerReRank": 0.5,
+    "SHybridGlobal": 0.1,
+    "SHybridPerPlayer": 0.2,
+    "SHybridGlobalReRank": 0.25,
+    "SHybridPerPlayerReRank": 0.5
+  },
+  "same_as_earlier": {
+    "RecentPop": true,
+    "ItemKNN": true,
+    "EASE": true,
+    "Hybrid": true,
+    "GlobalReRank": true,
+    "PerPlayerReRank": true,
+    "SHybridGlobal": true,
+    "SHybridPerPlayer": true,
+    "SHybridGlobalReRank": true,
+    "SHybridPerPlayerReRank": true
+  },
+  "all_same": true,
+  "reference_ease": {
+    "lambda": 50,
+    "exp_ndcg@10_mean": 0.028459194953442613,
+    "exp_ndcg@10_std": 0.0006761207012710199,
+    "main_ndcg@10_mean": 0.04619102496831338,
+    "main_ndcg@10_std": 0.0016660845800963505,
+    "objective_mean": 0.03732510996087799,
+    "objective_std": 0.0007843203492567951,
+    "keep": 0.95
+  },
+  "selected_trials": {
+    "RecentPop": {
+      "objective_mean": 0.018166802788807106,
+      "objective_std": 0.0006112932307438772,
+      "exp_ndcg@10_mean": 0.013162957391536834,
+      "exp_ndcg@10_std": 0.0010552924179792398,
+      "main_ndcg@10_mean": 0.023170648186077385,
+      "main_ndcg@10_std": 0.0013008826276733564,
+      "exp_ratio_seed_mean": 0.4630550815178493,
+      "exp_ratio_seed_std": 0.04310691863249217,
+      "main_ratio_seed_mean": 0.5013515537493826,
+      "main_ratio_seed_std": 0.011531051054519095,
+      "exp_ratio_of_means": 0.4625203704135192,
+      "main_ratio_of_means": 0.5016266298912448
+    },
+    "ItemKNN": {
+      "objective_mean": 0.03249708346897482,
+      "objective_std": 0.0008005602780893422,
+      "exp_ndcg@10_mean": 0.022543011101520856,
+      "exp_ndcg@10_std": 0.0004457912900873416,
+      "main_ndcg@10_mean": 0.04245115583642879,
+      "main_ndcg@10_std": 0.0018261825489870515,
+      "exp_ratio_seed_mean": 0.7925105256302479,
+      "exp_ratio_seed_std": 0.025709042465542467,
+      "main_ratio_seed_mean": 0.9190235748645786,
+      "main_ratio_seed_std": 0.02066052453615093,
+      "exp_ratio_of_means": 0.7921169638986539,
+      "main_ratio_of_means": 0.9190347229910983
+    },
+    "EASE": {
+      "objective_mean": 0.03732510996087799,
+      "objective_std": 0.0007843203492567951,
+      "exp_ndcg@10_mean": 0.028459194953442613,
+      "exp_ndcg@10_std": 0.0006761207012710199,
+      "main_ndcg@10_mean": 0.04619102496831338,
+      "main_ndcg@10_std": 0.0016660845800963505,
+      "exp_ratio_seed_mean": 1.0,
+      "exp_ratio_seed_std": 0.0,
+      "main_ratio_seed_mean": 1.0,
+      "main_ratio_seed_std": 0.0,
+      "exp_ratio_of_means": 1.0,
+      "main_ratio_of_means": 1.0
+    },
+    "Hybrid": {
+      "objective_mean": 0.03732510996087799,
+      "objective_std": 0.0007843203492567951,
+      "exp_ndcg@10_mean": 0.028459194953442613,
+      "exp_ndcg@10_std": 0.0006761207012710199,
+      "main_ndcg@10_mean": 0.04619102496831338,
+      "main_ndcg@10_std": 0.0016660845800963505,
+      "exp_ratio_seed_mean": 1.0,
+      "exp_ratio_seed_std": 0.0,
+      "main_ratio_seed_mean": 1.0,
+      "main_ratio_seed_std": 0.0,
+      "exp_ratio_of_means": 1.0,
+      "main_ratio_of_means": 1.0
+    },
+    "GlobalReRank": {
+      "objective_mean": 0.03759462959845185,
+      "objective_std": 0.0006463621194612484,
+      "exp_ndcg@10_mean": 0.028932211638095957,
+      "exp_ndcg@10_std": 0.0007997517729413894,
+      "main_ndcg@10_mean": 0.04625704755880775,
+      "main_ndcg@10_std": 0.0013151441146030721,
+      "exp_ratio_seed_mean": 1.0165540509750541,
+      "exp_ratio_seed_std": 0.0062444496065017455,
+      "main_ratio_seed_mean": 1.0016547762007835,
+      "main_ratio_seed_std": 0.008131325538665753,
+      "exp_ratio_of_means": 1.0166208736904598,
+      "main_ratio_of_means": 1.0014293380703214
+    },
+    "PerPlayerReRank": {
+      "objective_mean": 0.037567357738010995,
+      "objective_std": 0.0008333532046557068,
+      "exp_ndcg@10_mean": 0.02894369050770862,
+      "exp_ndcg@10_std": 0.0006497741709784871,
+      "main_ndcg@10_mean": 0.04619102496831338,
+      "main_ndcg@10_std": 0.0016660845800963505,
+      "exp_ratio_seed_mean": 1.0170659378838682,
+      "exp_ratio_seed_std": 0.0065731049779521695,
+      "main_ratio_seed_mean": 1.0,
+      "main_ratio_seed_std": 0.0,
+      "exp_ratio_of_means": 1.0170242185367018,
+      "main_ratio_of_means": 1.0
+    },
+    "SHybridGlobal": {
+      "objective_mean": 0.0359618079033825,
+      "objective_std": 0.0006833600189926678,
+      "exp_ndcg@10_mean": 0.027526935884228047,
+      "exp_ndcg@10_std": 0.0006783501615453799,
+      "main_ndcg@10_mean": 0.044396679922536944,
+      "main_ndcg@10_std": 0.0014221383837054028,
+      "exp_ratio_seed_mean": 0.9672300000899497,
+      "exp_ratio_seed_std": 0.0030935574673245283,
+      "main_ratio_seed_mean": 0.9612734625729711,
+      "main_ratio_seed_std": 0.005363201119937441,
+      "exp_ratio_of_means": 0.9672422543666579,
+      "main_ratio_of_means": 0.9611538162011486
+    },
+    "SHybridPerPlayer": {
+      "objective_mean": 0.0367545369961575,
+      "objective_std": 0.0008155238054516729,
+      "exp_ndcg@10_mean": 0.027318049024001624,
+      "exp_ndcg@10_std": 0.0006877138449650759,
+      "main_ndcg@10_mean": 0.04619102496831338,
+      "main_ndcg@10_std": 0.0016660845800963505,
+      "exp_ratio_seed_mean": 0.9598804720198588,
+      "exp_ratio_seed_std": 0.0032160498322333746,
+      "main_ratio_seed_mean": 1.0,
+      "main_ratio_seed_std": 0.0,
+      "exp_ratio_of_means": 0.9599023819434166,
+      "main_ratio_of_means": 1.0
+    },
+    "SHybridGlobalReRank": {
+      "objective_mean": 0.03628725529387069,
+      "objective_std": 0.0005543963711148941,
+      "exp_ndcg@10_mean": 0.02815862814998088,
+      "exp_ndcg@10_std": 0.0007395508252281338,
+      "main_ndcg@10_mean": 0.044415882437760484,
+      "main_ndcg@10_std": 0.0012257691237073246,
+      "exp_ratio_seed_mean": 0.9894116759831896,
+      "exp_ratio_seed_std": 0.007644137856669462,
+      "main_ratio_seed_mean": 0.9618197560520516,
+      "main_ratio_seed_std": 0.009846491725586238,
+      "exp_ratio_of_means": 0.9894386751293056,
+      "main_ratio_of_means": 0.9615695358184707
+    },
+    "SHybridPerPlayerReRank": {
+      "objective_mean": 0.03709002960267969,
+      "objective_std": 0.0008002244079076378,
+      "exp_ndcg@10_mean": 0.02798903423704599,
+      "exp_ndcg@10_std": 0.0006117853463513847,
+      "main_ndcg@10_mean": 0.04619102496831338,
+      "main_ndcg@10_std": 0.0016660845800963505,
+      "exp_ratio_seed_mean": 0.9835338682947384,
+      "exp_ratio_seed_std": 0.007099801679710899,
+      "main_ratio_seed_mean": 1.0,
+      "main_ratio_seed_std": 0.0,
+      "exp_ratio_of_means": 0.9834794794032026,
+      "main_ratio_of_means": 1.0
+    }
+  },
+  "gap_to_nearest_rival": {
+    "RecentPop": {
+      "rival": 7,
+      "diff_mean": 0.00039075985743860646,
+      "diff_std": 0.00023103804543836808,
+      "diff_over_std": 1.6913225555435454,
+      "diff_over_larger_trial_std": 0.5400221322459866
+    },
+    "ItemKNN": {
+      "rival": 100,
+      "diff_mean": 8.351094426392036e-05,
+      "diff_std": 0.00012425699696863067,
+      "diff_over_std": 0.6720824283642002,
+      "diff_over_larger_trial_std": 0.104315623132379
+    },
+    "EASE": {
+      "rival": 100,
+      "diff_mean": 2.1936021856359954e-05,
+      "diff_std": 0.00015605057531566015,
+      "diff_over_std": 0.1405699518376502,
+      "diff_over_larger_trial_std": 0.02796819166702235
+    },
+    "Hybrid": {
+      "rival": 0.75,
+      "diff_mean": 0.004471251108076531,
+      "diff_std": 0.0005112145632595286,
+      "diff_over_std": 8.746329681157006,
+      "diff_over_larger_trial_std": 5.7007970178427625
+    },
+    "GlobalReRank": {
+      "rival": 0.1,
+      "diff_mean": 4.958322243143604e-05,
+      "diff_std": 6.447697941140491e-05,
+      "diff_over_std": 0.7690065955953512,
+      "diff_over_larger_trial_std": 0.07396473233643391
+    },
+    "PerPlayerReRank": {
+      "rival": 0.25,
+      "diff_mean": 1.9105769835883745e-05,
+      "diff_std": 0.00011766567178594425,
+      "diff_over_std": 0.16237335448728576,
+      "diff_over_larger_trial_std": 0.022926377110144003
+    },
+    "SHybridGlobal": {
+      "rival": 0,
+      "diff_mean": -0.0013633020574954913,
+      "diff_std": 0.0001137330037722845,
+      "diff_over_std": -11.986864078830504,
+      "diff_over_larger_trial_std": -1.738195443720575
+    },
+    "SHybridPerPlayer": {
+      "rival": 0,
+      "diff_mean": -0.0005705729647204908,
+      "diff_std": 4.373998731877738e-05,
+      "diff_over_std": -13.044653181130355,
+      "diff_over_larger_trial_std": -0.6996398644727267
+    },
+    "SHybridGlobalReRank": {
+      "rival": 0.1,
+      "diff_mean": 0.0001553848038446451,
+      "diff_std": 0.00016168099279415872,
+      "diff_over_std": 0.96105795220141,
+      "diff_over_larger_trial_std": 0.24443209887786768
+    },
+    "SHybridPerPlayerReRank": {
+      "rival": 0.25,
+      "diff_mean": 7.194875428044589e-05,
+      "diff_std": 0.00010304103353871672,
+      "diff_over_std": 0.6982534220545431,
+      "diff_over_larger_trial_std": 0.08991072200430839
+    }
+  },
+  "rules": {
+    "RecentPop": "highest 5-seed mean objective",
+    "ItemKNN": "highest 5-seed mean objective",
+    "EASE": "highest 5-seed mean objective",
+    "Hybrid": "highest 5-seed mean objective",
+    "GlobalReRank": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)",
+    "PerPlayerReRank": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)",
+    "SHybridGlobal": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)",
+    "SHybridPerPlayer": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)",
+    "SHybridGlobalReRank": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)",
+    "SHybridPerPlayerReRank": "group rule on 5-seed means (explorer and mainstream NDCG@10 each >= keep x EASE's)"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_per_group": 9652,
+  "players_scored": 56765,
+  "n_trials_tuned": 50,
+  "trials_per_model": {
+    "RecentPop": 5,
+    "ItemKNN": 5,
+    "EASE": 5,
+    "Hybrid": 5,
+    "GlobalReRank": 5,
+    "PerPlayerReRank": 5,
+    "SHybridGlobal": 5,
+    "SHybridPerPlayer": 5,
+    "SHybridGlobalReRank": 5,
+    "SHybridPerPlayerReRank": 5
+  },
+  "candidate_rule": "reviewed_or_new",
+  "earlier_runs": [
+    "supplementary_material_v1.0\\runs\\val_seeds_20261214-214352"
+  ],
+  "checks": {
+    "sizes_seed0": true,
+    "sizes_seed1": true,
+    "sizes_seed2": true,
+    "sizes_seed3": true,
+    "sizes_seed4": true,
+    "ref_set_reproduces_earlier_objectives": {
+      "n_trials_compared": 53,
+      "max_abs_diff": 0.0005680982735961314,
+      "max_rel_diff": 0.11013515572642411,
+      "ok": true,
+      "per_model": {
+        "Random": {
+          "trials": 1,
+          "max_abs_diff_objective": 2.802398682596888e-05,
+          "max_players_with_other_ndcg10": 21
+        },
+        "MostPop": {
+          "trials": 1,
+          "max_abs_diff_objective": 4.85722573273506e-17,
+          "max_players_with_other_ndcg10": 0
+        },
+        "TagCBF": {
+          "trials": 1,
+          "max_abs_diff_objective": 0.00030923080837092116,
+          "max_players_with_other_ndcg10": 468
+        },
+        "RecentPop": {
+          "trials": 5,
+          "max_abs_diff_objective": 8.326672684688674e-17,
+          "max_players_with_other_ndcg10": 0
+        },
+        "ItemKNN": {
+          "trials": 5,
+          "max_abs_diff_objective": 7.632783294297951e-17,
+          "max_players_with_other_ndcg10": 0
+        },
+        "EASE": {
+          "trials": 5,
+          "max_abs_diff_objective": 6.245004513516506e-17,
+          "max_players_with_other_ndcg10": 0
+        },
+        "Hybrid": {
+          "trials": 5,
+          "max_abs_diff_objective": 0.00030923080837092116,
+          "max_players_with_other_ndcg10": 468
+        },
+        "GlobalReRank": {
+          "trials": 5,
+          "max_abs_diff_objective": 0.0005680982735961314,
+          "max_players_with_other_ndcg10": 126
+        },
+        "PerPlayerReRank": {
+          "trials": 5,
+          "max_abs_diff_objective": 9.883455569338617e-05,
+          "max_players_with_other_ndcg10": 11
+        },
+        "SHybridGlobal": {
+          "trials": 5,
+          "max_abs_diff_objective": 0.00032601804212762167,
+          "max_players_with_other_ndcg10": 122
+        },
+        "SHybridPerPlayer": {
+          "trials": 5,
+          "max_abs_diff_objective": 0.00015875771742081962,
+          "max_players_with_other_ndcg10": 34
+        },
+        "SHybridGlobalReRank": {
+          "trials": 5,
+          "max_abs_diff_objective": 9.925520743047506e-05,
+          "max_players_with_other_ndcg10": 36
+        },
+        "SHybridPerPlayerReRank": {
+          "trials": 5,
+          "max_abs_diff_objective": 8.319668322067514e-05,
+          "max_players_with_other_ndcg10": 12
+        }
+      },
+      "note": "information only: old vs new candidate rule"
+    },
+    "metrics_in_0_1": true
+  },
+  "smoke": false
+}

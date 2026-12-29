@@ -1,0 +1,13 @@
+{
+  "setting": "tagdiv=33",
+  "eligible": 221221,
+  "explorers": 12988,
+  "mainstream": 162124,
+  "per_seed_per_group": 12988,
+  "niche_games": 17838,
+  "q_H": 0.5690015694040226,
+  "q_NR": 0.025,
+  "explorers_with_F0": 0,
+  "train_positives": 15932804,
+  "target_positives": 441312
+}

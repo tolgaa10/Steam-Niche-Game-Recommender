@@ -1,0 +1,42 @@
+[
+  {
+    "step": "table_IV_tuning",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.17
+  },
+  {
+    "step": "table_V_main_results",
+    "seconds": 3.3,
+    "peak_rss_gb": 0.44
+  },
+  {
+    "step": "table_VI_ablation",
+    "seconds": 1.8,
+    "peak_rss_gb": 0.51
+  },
+  {
+    "step": "tests_and_bootstrap",
+    "seconds": 20.8,
+    "peak_rss_gb": 0.72
+  },
+  {
+    "step": "table_VII_significance",
+    "seconds": 21.3,
+    "peak_rss_gb": 0.72
+  },
+  {
+    "step": "sensitivity",
+    "seconds": 0.3,
+    "peak_rss_gb": 0.55
+  },
+  {
+    "step": "figures",
+    "seconds": 1.3,
+    "peak_rss_gb": 0.59
+  },
+  {
+    "step": "comparison",
+    "seconds": 0.5,
+    "peak_rss_gb": 0.71
+  }
+]

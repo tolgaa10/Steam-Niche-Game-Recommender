@@ -1,0 +1,266 @@
+paths:
+  data: ../dataset
+  cache: cache
+  runs: runs
+candidate_rule: reviewed_or_new
+selected:
+  RecentPop_W: 60
+  ItemKNN_k: 200
+  EASE_reg: 50
+  alpha: 1
+  WG_lambda: 0.25
+  WP_lambda_max: 0.5
+  SG_rho: 0.1
+  SG_lambda: 0.25
+  rho_max: 0.2
+  lambda_max: 0.5
+sources:
+  dataset_stats: 2612281600-dataset-stats
+  tune: 2612201833-tune-5seeds
+  test: 2612201900-test-all
+  ablation: 2612201915-ablation
+  sensitivity: 2612201925-sensitivity
+  demo: 2612201925-demo-export
+  reference: 2612202000-report-tables
+split:
+  val_months: 3
+  test_months: 3
+labels:
+  pos_hours: 2.0
+players:
+  train_min: 5
+  elig_min: 10
+games:
+  head_share: 0.2
+  niche_min_pop: 5
+  niche_min_pos_ratio: 0.7
+  new_days: 90
+  min_tags_new: 3
+  ease_min_pop: 20
+explorer:
+  volume: 20
+  active_months: 6
+  window_months: 12
+  top_pct: 0.25
+  entropy_top_tags: 5
+eval:
+  Ks:
+  - 10
+  - 20
+  list_len: 20
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  tune_seed: 0
+  max_per_group: 50000
+  calibration_share: 0.2
+grids:
+  RecentPop:
+    param: W
+    values:
+    - 7
+    - 14
+    - 30
+    - 60
+    - 90
+  ItemKNN:
+    param: k
+    values:
+    - 25
+    - 50
+    - 100
+    - 200
+    - 400
+  EASE:
+    param: lambda
+    values:
+    - 50
+    - 100
+    - 500
+    - 1000
+    - 2000
+  Hybrid:
+    param: alpha
+    values:
+    - 0
+    - 0.25
+    - 0.5
+    - 0.75
+    - 1
+  GlobalReRank:
+    param: lambda
+    values:
+    - 0
+    - 0.1
+    - 0.25
+    - 0.5
+    - 1
+  PerPlayerReRank:
+    param: lambda_max
+    values:
+    - 0
+    - 0.1
+    - 0.25
+    - 0.5
+    - 1
+  SHybridGlobal:
+    param: rho
+    values:
+    - 0
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.5
+  SHybridPerPlayer:
+    param: rho_max
+    values:
+    - 0
+    - 0.1
+    - 0.2
+    - 0.3
+    - 0.5
+  SHybridGlobalReRank:
+    param: lambda
+    values:
+    - 0
+    - 0.1
+    - 0.25
+    - 0.5
+    - 1
+  SHybridPerPlayerReRank:
+    param: lambda_max
+    values:
+    - 0
+    - 0.1
+    - 0.25
+    - 0.5
+    - 1
+switch:
+  keep: 0.95
+significance:
+  metrics:
+  - ndcg
+  - niche_recall
+  - new_recall
+  - coldstrict_recall
+  - arp
+  - miscal
+  alpha: 0.05
+  bootstrap: 10000
+  bootstrap_seed: 0
+  mainstream_seed: 0
+  round_decimals: 6
+demo:
+  seed: 0
+  explorers: 25
+  mainstream: 15
+  examples: 10
+  top_k: 10
+  top_tags: 5
+  top_games: 8
+  list_len: 20
+  explain_tags: 3
+  explain_games: 2
+compute:
+  batch_users: 1000
+  cooc_block: 1000
+  knn_kmax: 400
+smoke:
+  user_mod: 50
+  grids:
+    RecentPop:
+    - 7
+    - 30
+    ItemKNN:
+    - 50
+    - 200
+    EASE:
+    - 100
+    - 1000
+    Hybrid:
+    - 0
+    - 0.5
+    GlobalReRank:
+    - 0
+    - 0.5
+    PerPlayerReRank:
+    - 0
+    - 0.5
+    SHybridGlobal:
+    - 0
+    - 0.2
+    SHybridPerPlayer:
+    - 0
+    - 0.2
+    SHybridGlobalReRank:
+    - 0
+    - 0.5
+    SHybridPerPlayerReRank:
+    - 0
+    - 0.5
+expected_test_counts:
+  eligible: 221221
+  explorers: 11802
+  mainstream: 162124
+  ease_games: 23491
+  niche_games: 17838
+  cold_new: 1782
+  warm_new: 1615
+sensitivity:
+  settings:
+  - - h=0
+    - labels
+    - pos_hours
+    - 0.0
+  - - h=5
+    - labels
+    - pos_hours
+    - 5.0
+  - - volume=10
+    - explorer
+    - volume
+    - 10
+  - - volume=30
+    - explorer
+    - volume
+    - 30
+  - - active=4
+    - explorer
+    - active_months
+    - 4
+  - - active=8
+    - explorer
+    - active_months
+    - 8
+  - - tagdiv=20
+    - explorer
+    - top_pct_entropy
+    - 0.2
+  - - tagdiv=33
+    - explorer
+    - top_pct_entropy
+    - 0.33
+  - - nicheshare=20
+    - explorer
+    - top_pct_nr
+    - 0.2
+  - - nicheshare=33
+    - explorer
+    - top_pct_nr
+    - 0.33
+  - - m=3
+    - games
+    - niche_min_pop
+    - 3
+  - - m=10
+    - games
+    - niche_min_pop
+    - 10
+  expected_explorers:
+    volume=10: 12135
+    volume=30: 10370
+    active=4: 17141
+    active=8: 6874
